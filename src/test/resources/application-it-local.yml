@@ -1,0 +1,8 @@
+spring:
+  datasource:
+    url: ${IT_DB_URL:jdbc:postgresql://localhost:5432/sms_enterprise_test}
+    username: ${IT_DB_USERNAME:postgres}
+    password: ${IT_DB_PASSWORD:postgres}
+app:
+  jwt:
+    secret: test-only-secret-key-at-least-32-bytes-long-for-it-local
