@@ -123,4 +123,6 @@ public class Student extends BaseAuditableEntity {
     public String getFullName() {
         return (lastName == null || lastName.isBlank()) ? firstName : firstName + " " + lastName;
     }
+    
+    
 }

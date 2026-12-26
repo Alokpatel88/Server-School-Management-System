@@ -270,4 +270,9 @@ public class StudentService implements StudentInternalApi {
         return studentRepository.findById(id)
                 .orElseThrow(() -> new ResourceNotFoundException("Student", id));
     }
+    
+    public List<StudentResponse> listAllIncludingDeleted() {
+		List<Student> students = studentRepository.findAllIncludingDeleted();
+		return students.stream().map(StudentResponse::from).toList();
+	}
 }
