@@ -14,3 +14,7 @@ uploads/
 .metadata/
 .idea/
 *.iml
+
+# Practice / Demo files
+**/com/sms/demo/
+**/com/sms/testDemo/
